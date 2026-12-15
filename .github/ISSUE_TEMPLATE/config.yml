@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/HoosseinRahimi/ForgeFlow-AI/discussions
+    about: Questions, ideas, and feedback about the Community Edition
+  - name: Security policy
+    url: https://github.com/HoosseinRahimi/ForgeFlow-AI/blob/main/SECURITY.md
+    about: How to report security-sensitive findings privately

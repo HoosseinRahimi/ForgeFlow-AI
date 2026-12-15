@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/HoosseinRahimi/ForgeFlow-AI/actions/workflows/community-ci.yml/badge.svg)](https://github.com/HoosseinRahimi/ForgeFlow-AI/actions/workflows/community-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/HoosseinRahimi/ForgeFlow-AI)](https://github.com/HoosseinRahimi/ForgeFlow-AI/releases)
 [![Live showcase](https://img.shields.io/badge/Live-Showcase-0e8a78.svg)](https://hoosseinrahimi.github.io/ForgeFlow-AI/)
 
 **AI-native project operations for teams that build software.**
@@ -111,7 +112,7 @@ Have questions, ideas, or feedback? Join our [GitHub Discussions](https://github
 
 ## Version
 
-Current runnable Community Edition: **v0.15.0**.
+Current runnable Community Edition: **[v0.15.0](https://github.com/HoosseinRahimi/ForgeFlow-AI/releases/tag/v0.15.0)** — see [RELEASE_NOTES.md](RELEASE_NOTES.md) for the full history.
 
 ## Deployment
 
@@ -120,3 +121,4 @@ The marketing/showcase landing page is deployed to GitHub Pages from `main` ([ho
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
